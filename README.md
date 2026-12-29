@@ -1,25 +1,20 @@
-# ModernUO Custom Scripts
+## Custom ModernUO Scripts
 
-**Custom systems for ModernUO Ultima Online servers.**
-
-
----
-
-## Requirements
-
-- **ModernUO** — built and tested against the current release.
-- **.NET SDK** — whatever the current ModernUO build expects (10.0.x at time of writing).
-- **Some stock files are replaced, for example** — `Scripts/SkillHandlers/AnimalLore.cs` and `Scripts/Mobiles/AIType.cs`. Back these up before deploying. Details are in each system's documentation.
+**Some stock files are replaced.** Back these up before deploying.
 
 ---
 
-## Getting Started
+## Systems
 
-1. Clone or download this repository.
-2. Copy the files into your ModernUO `Scripts/` folder following the layout in each system's doc.
-3. Back up any stock files listed, then overwrite them.
-4. `dotnet build` — the project should compile cleanly.
-5. Test on a copy of your save data before going live.
+| System | Summary |
+|---|---|
+| **Corpse Retrieval** | Ghosts teleport to a stone and pay 15K gold to pull their carried items from anywhere, destroying all corpse gold |
+| **MyStats Dashboard** | `[mystats` — one-window character sheet: attributes, resists, combat, magic, skills. |
+| **Free Skills** | 19 skills gain without counting toward the 720 cap. Works with Soulstones, NPC training. |
+| **Mercenaries** | Legendary hireables (Fighter, Paladin, Archer) from bank gold. Bonded, 4 control slots, self-recovering. |
+| **Pets & Taming** | Three pet tiers (Companions, Legendary, Named), a single-page Animal Lore training dashboard, and a pet shrink system. |
+| **Townhouses** | Turn any static building into a purchasable player home with regions, access lists, and lockdowns. |
+| **Virtual Storage** | Iron chests that store bulk resources virtually by type and count, saving server item counts. |
 
 ---
 
