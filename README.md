@@ -17,5 +17,6 @@
 | **Virtual Storage** | Iron chests that store bulk resources virtually by type and count, saving server item counts. |
 
 ---
+<img width="2562" height="1787" alt="Dashboards" src="https://github.com/user-attachments/assets/706d845a-e3d4-4f7e-92b5-5c1c79ed3a98" />
 
 #### License **GPL-3.0**
